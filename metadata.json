@@ -1,0 +1,7 @@
+{
+  "name": "Ratel AI demo",
+  "description": "Ratel AI is your culturally-aware AI companion for Africa, designed to help you learn, earn, and grow. It features specialized studios for various tasks, a community hub, and personalized chat experiences.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
